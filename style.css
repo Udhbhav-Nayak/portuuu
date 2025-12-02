@@ -1,0 +1,41 @@
+body,h1,h2,p{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 1.6;
+}
+header{
+    background-color:pink ;
+    text-align: center;
+    align-items: center;
+    padding: 1rem;
+}
+main{
+    padding: 2rem;
+}
+.profile{
+    display: flex;
+    align-items: center;
+}
+.photo{
+    padding: 2rem;
+}
+.photo img{
+    max-width: 200px;
+    height:auto;
+    border-radius: 1000px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+
+
+}
+.bio{
+    flex: 2;
+}
+footer{
+    text-align: center;
+    padding: 1rem;
+    background-color: coral;
+    color: blue;
+}
